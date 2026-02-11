@@ -1,0 +1,6 @@
+{
+  "bootstrap_servers": "localhost:29092",
+  "topic": "stock-stream",
+  "tickers": ["AAPL", "GOOGL", "TSLA", "MSFT"],
+  "interval_seconds": 5
+}
